@@ -1,0 +1,176 @@
+@use './variables.scss' as *;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #app {
+  width: 100%;
+  height: 100%;
+  font-family: $font-family;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: $bg-color;
+  color: $text-primary;
+  font-size: $font-size-base;
+}
+
+// 苹果风格卡片
+.apple-card {
+  background: $card-bg;
+  border-radius: $radius-lg;
+  box-shadow: $shadow-md;
+  padding: $spacing-lg;
+  transition: $transition-base;
+  
+  &:hover {
+    box-shadow: $shadow-lg;
+    transform: translateY(-2px);
+  }
+}
+
+// 苹果风格按钮
+.apple-button {
+  border-radius: $radius-md;
+  font-weight: 500;
+  transition: $transition-fast;
+  border: none;
+  
+  &.primary {
+    background: $primary-gradient;
+    color: white;
+    
+    &:hover {
+      opacity: 0.9;
+      transform: scale(1.02);
+    }
+  }
+}
+
+// 滚动条样式
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: $border-color;
+  border-radius: 4px;
+  
+  &:hover {
+    background: $text-tertiary;
+  }
+}
+
+// Element Plus 主题定制
+.el-button--primary {
+  background: $primary-color;
+  border-color: $primary-color;
+  
+  &:hover {
+    background: $primary-light;
+    border-color: $primary-light;
+  }
+  
+  &:active {
+    background: $primary-dark;
+    border-color: $primary-dark;
+  }
+}
+
+.el-menu {
+  border-right: none;
+}
+
+.el-card {
+  border-radius: $radius-lg;
+  box-shadow: $shadow-sm;
+  border: 1px solid $border-color;
+}
+
+.el-table {
+  border-radius: $radius-md;
+  
+  th {
+    background-color: $bg-color;
+    color: $text-primary;
+    font-weight: 600;
+  }
+}
+
+.el-pagination {
+  .el-pager li.is-active {
+    background-color: $primary-color;
+  }
+}
+
+// 页面容器
+.page-container {
+  padding: $spacing-lg;
+  min-height: 100%;
+}
+
+.page-header {
+  margin-bottom: $spacing-lg;
+  
+  h2 {
+    font-size: $font-size-xxl;
+    font-weight: 600;
+    color: $text-primary;
+    margin-bottom: $spacing-sm;
+  }
+  
+  p {
+    color: $text-secondary;
+    font-size: $font-size-base;
+  }
+}
+
+// 工具栏
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: $spacing-md;
+  padding: $spacing-md;
+  background: $card-bg;
+  border-radius: $radius-md;
+  box-shadow: $shadow-sm;
+}
+
+// 状态标签
+.status-tag {
+  padding: 4px 12px;
+  border-radius: $radius-sm;
+  font-size: $font-size-sm;
+  font-weight: 500;
+  
+  &.success {
+    background: rgba(52, 199, 89, 0.1);
+    color: $success-color;
+  }
+  
+  &.warning {
+    background: rgba(255, 149, 0, 0.1);
+    color: $warning-color;
+  }
+  
+  &.danger {
+    background: rgba(255, 59, 48, 0.1);
+    color: $danger-color;
+  }
+  
+  &.info {
+    background: rgba(90, 200, 250, 0.1);
+    color: $info-color;
+  }
+}
